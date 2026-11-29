@@ -6,6 +6,17 @@
 
 A utility for converting GGUF model files into the Q4NX format. This tool supports converting language, vision, and audio model weights.
 
+## Upstream source and license
+
+The converter and model recipes come from the
+[FastFlowLM Q4NX Converter](https://github.com/ROCm/FastFlowLM/tree/b5b7950ddfcfa29a73a7285534de5d4ba0caee5f/flm-dev-kit/FLM_Q4NX_Converter),
+maintained by AMD in the ROCm FastFlowLM repository. The original source is
+copyright Advanced Micro Devices, Inc. and is provided under the MIT license.
+See [LICENSE_RUNTIME.txt](LICENSE_RUNTIME.txt) for the copyright and license text.
+
+This standalone repository adds the Inkling-2 Mini setup instructions and the
+`check_inkling2_gguf.py` input checker.
+
 ## Standalone Inkling-2 Mini conversion
 
 The AMD-hosted converter's supported-model list did not mention Inkling-2
